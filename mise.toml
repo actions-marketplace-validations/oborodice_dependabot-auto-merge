@@ -1,6 +1,6 @@
 [tools]
-action-validator = "latest"
-actionlint = "latest"
-bats = "latest"
-lefthook = "latest"
-shellcheck = "latest"
+action-validator = "0.9.0"
+actionlint = "1.7.12"
+bats = "1.14.0"
+lefthook = "2.3.2"
+shellcheck = "0.12.0"
