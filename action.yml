@@ -1,6 +1,10 @@
 name: Auto-merge Dependabot PR
 description: Auto-merge a Dependabot PR when its update type is allowed.
 
+branding:
+  icon: git-merge
+  color: purple
+
 inputs:
   github-token:
     description: Token used to fetch metadata and merge the PR.
