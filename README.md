@@ -41,3 +41,7 @@ $ lefthook install
 $ bats test
 $ scripts/release.sh 1.0.0
 ```
+
+## Security
+
+To report a security flaw privately, see [SECURITY.md](SECURITY.md).
